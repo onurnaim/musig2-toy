@@ -1,0 +1,20 @@
+{
+  "name": "musig2-toy",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm -ws run build",
+    "test": "vitest run",
+    "dev": "tsx apps/cli/src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "tsup": "^8.3.0",
+    "tsx": "^4.19.2",
+    "vitest": "^2.1.1"
+  }
+}
